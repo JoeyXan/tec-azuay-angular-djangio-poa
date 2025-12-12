@@ -1,0 +1,85 @@
+:host {
+  display: block;
+  padding: 2rem;
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+}
+
+.dashboard-container {
+  h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .filters {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    justify-content: center;
+
+    input, select {
+      padding: 0.5rem;
+      border-radius: 5px;
+      border: 1px solid #333;
+      background-color: #1e1e3f;
+      color: #e0e0e0;
+    }
+  }
+
+  .charts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+
+    .chart-container {
+      background-color: #1e1e3f;
+      padding: 1.5rem;
+      border-radius: 8px;
+      text-align: center;
+    }
+  }
+
+  .table-container {
+    overflow-x: auto;
+    background-color: #1e1e3f;
+    padding: 1.5rem;
+    border-radius: 8px;
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+
+      th, td {
+        padding: 0.75rem;
+        text-align: left;
+        border-bottom: 1px solid #333;
+      }
+
+      th {
+        font-weight: 600;
+        color: #ffffff;
+      }
+
+      .status-verde {
+        color: #10B981;
+        font-weight: bold;
+      }
+
+      .status-amarillo {
+        color: #F59E0B;
+        font-weight: bold;
+      }
+
+      .status-naranja {
+        color: #F97316;
+        font-weight: bold;
+      }
+
+      .status-rojo {
+        color: #EF4444;
+        font-weight: bold;
+      }
+    }
+  }
+}

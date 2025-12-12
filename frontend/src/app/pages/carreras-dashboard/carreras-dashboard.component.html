@@ -1,0 +1,58 @@
+<div class="dashboard-container">
+  <h1>Dashboard Carreras Académicas</h1>
+
+  <div class="filters">
+    <select [(ngModel)]="carreraFilter" (ngModelChange)="applyFilters()">
+      <option value="">Todas las carreras</option>
+      <option *ngFor="let carrera of uniqueCarreras" [value]="carrera">{{ carrera }}</option>
+    </select>
+    <select [(ngModel)]="yearFilter" (ngModelChange)="applyFilters()">
+      <option [ngValue]="null">Todos los años</option>
+      <option *ngFor="let year of uniqueYears" [value]="year">{{ year }}</option>
+    </select>
+  </div>
+
+  <div class="charts-grid">
+    <div class="chart-container">
+      <h3>Indicadores por Carrera</h3>
+      <canvas baseChart
+              [data]="indicatorsChartData"
+              [type]="indicatorsChartType"
+              [options]="indicatorsChartOptions">
+      </canvas>
+    </div>
+    <div class="chart-container">
+      <h3>Cumplimiento por Carrera</h3>
+      <canvas baseChart
+              [data]="complianceChartData"
+              [type]="complianceChartType"
+              [options]="complianceChartOptions">
+      </canvas>
+    </div>
+  </div>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Año</th>
+          <th>Carrera</th>
+          <th>Indicador</th>
+          <th># Indicadores</th>
+          <th>Porcentaje</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let indicador of filteredIndicadores">
+          <td>{{ indicador.id }}</td>
+          <td>{{ indicador['año'] }}</td>
+          <td>{{ indicador.carrera }}</td>
+          <td>{{ indicador.indicador }}</td>
+          <td>{{ indicador.numero_indicadores }}</td>
+          <td>{{ indicador.porcentaje }}%</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
