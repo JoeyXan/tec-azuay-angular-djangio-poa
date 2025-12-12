@@ -1,0 +1,27 @@
+<div class="app-container">
+  <header class="app-header">
+    <div class="header-content">
+      <div class="logo-section">
+        <img src="assets/logo-tec-azuay.png" alt="TEC AZUAY" class="logo">
+        <div class="title-section">
+          <h1>TEC AZUAY</h1>
+          <p>Sistema de Seguimiento Institucional</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Inicio</a>
+        <a routerLink="/poa" routerLinkActive="active">POA</a>
+        <a routerLink="/proyectos" routerLinkActive="active">Proyectos</a>
+        <a routerLink="/pedi" routerLinkActive="active">PEDI</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2024 Instituto Superior Tecnológico del Azuay. Todos los derechos reservados.</p>
+  </footer>
+</div>
