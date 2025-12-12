@@ -1,0 +1,64 @@
+<div class="dashboard-container">
+  <h1>Dashboard PEDI 2023-2028</h1>
+
+  <div *ngIf="errorMessage" class="error-message">
+    {{ errorMessage }}
+  </div>
+
+  <div class="filters">
+    <select [(ngModel)]="areaFilter" (ngModelChange)="applyFilters()">
+      <option value="">Todas las áreas</option>
+      <option *ngFor="let area of uniqueAreas" [value]="area">{{ area }}</option>
+    </select>
+    <select [(ngModel)]="yearFilter" (ngModelChange)="applyFilters()">
+      <option [ngValue]="null">Todos los años</option>
+      <option *ngFor="let year of uniqueYears" [value]="year">{{ year }}</option>
+    </select>
+  </div>
+
+  <div class="charts-grid">
+    <div class="chart-container">
+      <h3>Estrategias por Área</h3>
+      <canvas baseChart
+              [data]="areaChartData"
+              [type]="areaChartType"
+              [options]="areaChartOptions">
+      </canvas>
+    </div>
+    <div class="chart-container">
+      <h3>Valor de Estrategias</h3>
+      <canvas baseChart
+              [data]="valueChartData"
+              [type]="valueChartType"
+              [options]="valueChartOptions">
+      </canvas>
+    </div>
+  </div>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Área</th>
+          <th># Estrategia</th>
+          <th>Estrategia General</th>
+          <th>Estrategia Específica</th>
+          <th>Año</th>
+          <th>Valor</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let pedi of filteredPedis">
+          <td>{{ pedi.id }}</td>
+          <td>{{ pedi.area }}</td>
+          <td>{{ pedi.numero_estrategia }}</td>
+          <td>{{ pedi.estrategia_general }}</td>
+          <td>{{ pedi.estrategia_especifica }}</td>
+          <td>{{ pedi['año'] }}</td>
+          <td>{{ pedi.valor }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

@@ -8,8 +8,11 @@
     <div *ngFor="let dashboard of dashboards" 
          class="dashboard-card"
          [routerLink]="dashboard.route"
-         [style.border-left-color]="dashboard.color">
-      <div class="icon">{{ dashboard.icon }}</div>
+         [style.border-left-color]="dashboard.color"
+         (mouseenter)="replaceIcons()">
+      <div class="icon">
+        <i [attr.data-feather]="dashboard.icon"></i>
+      </div>
       <h3>{{ dashboard.title }}</h3>
       <p>{{ dashboard.description }}</p>
       <button class="btn-view" [style.background-color]="dashboard.color">

@@ -1,0 +1,2686 @@
+- Building...
+
+Initial chunk files | Names         |  Raw size
+polyfills.js        | polyfills     |  88.09 kB |
+main.js             | main          |  80.48 kB |
+styles.css          | styles        |   1.35 kB |
+
+                    | Initial total | 169.92 kB
+
+Application bundle generation complete. [3.996 seconds]
+
+Watch mode enabled. Watching for file changes...
+  ➜  Local:   http://localhost:4200/
+- Changes detected. Rebuilding...
+
+
+No output file changes.
+
+Application bundle generation complete. [0.858 seconds]
+
+- Changes detected. Rebuilding...
+
+
+No output file changes.
+
+Application bundle generation complete. [0.108 seconds]
+
+- Changes detected. Rebuilding...
+
+Initial chunk files | Names | Raw size
+main.js             | main  | 80.78 kB |
+
+Application bundle generation complete. [1.181 seconds]
+
+Page reload sent to client(s).
+- Changes detected. Rebuilding...
+
+Initial chunk files | Names | Raw size
+main.js             | main  | 81.39 kB |
+
+Application bundle generation complete. [0.613 seconds]
+
+Page reload sent to client(s).
+- Changes detected. Rebuilding...
+
+Application bundle generation failed. [1.013 seconds]
+
+✘ [ERROR] TS2420: Class 'ProyectosDashboardComponent' incorrectly implements interface 'OnInit'.
+  Property 'ngOnInit' is missing in type 'ProyectosDashboardComponent' but required in type 'OnInit'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:17:13:
+      17 │ export class ProyectosDashboardComponent implements OnInit {
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  'ngOnInit' is declared here.
+
+    node_modules/@angular/core/index.d.ts:7604:4:
+      7604 │     ngOnInit(): void;
+           ╵     ~~~~~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS2369: A parameter property is only allowed in a constructor implementation. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:14:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵               ~~~~~~~~~~~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS-992003: No suitable injection token for parameter 'apiService' of class 'ProyectosDashboardComponent'.
+  Consider using the @Inject decorator to specify an injection token. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:22:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                       ~~~~~~~~~~
+
+  This type does not have a value, so it cannot be used as injection token.
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:34:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                   ~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'Api'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:34:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                   ~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:37:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                      ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'Service'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:38:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                       ~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:45:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                              ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'ngOnInit'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:75:2:
+      75 │   ngOnInit(): void {
+         ╵   ~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:75:12:
+      75 │   ngOnInit(): void {
+         ╵             ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:76:8:
+      76 │     this.loadProyectos();
+         ╵         ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:76:24:
+      76 │     this.loadProyectos();
+         ╵                         ^
+
+
+✘ [ERROR] Unexpected "."
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:78:10:
+      78 │     this: .loadProyectos()
+         ╵           ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'loadProyectos'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:79:2:
+      79 │   loadProyectos(): void {
+         ╵   ~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:79:17:
+      79 │   loadProyectos(): void {
+         ╵                  ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:80:8:
+      80 │     this.apiService.getProyectos().pipe(
+         ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:82:8:
+      82 │         this.errorMessage = 'Error al cargar los datos de los Proy...
+         ╵         ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'response' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:86:16:
+      86 │     ).subscribe(response => {
+         ╵                 ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:87:6:
+      87 │       this.proyectos = response.results;
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:88:6:
+      88 │       this.filteredProyectos = response.results;
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:6:
+      89 │       this.uniqueYears = [...new Set(this.proyectos.map(p => p.añ...
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:37:
+      89 │ ... this.uniqueYears = [...new Set(this.proyectos.map(p => p.año))];
+         ╵                                    ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:56:
+      89 │ ... this.uniqueYears = [...new Set(this.proyectos.map(p => p.año))];
+         ╵                                                       ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:90:6:
+      90 │       this.updateCharts();
+         ╵       ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:91:6:
+      91 │     });
+         ╵       ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'applyFilters'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:94:2:
+      94 │   applyFilters(): void {
+         ╵   ~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:94:16:
+      94 │   applyFilters(): void {
+         ╵                 ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:8:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:29:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵                              ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'proyecto' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:51:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵                                                    ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:96:33:
+      96 │       const matchesResponsible = this.responsibleFilter ? proyecto...
+         ╵                                  ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:96:102:
+      96 │ ...nsable.toLowerCase().includes(this.responsibleFilter.toLowerCas...
+         ╵                                  ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:97:26:
+      97 │       const matchesYear = this.yearFilter ? proyecto.año === this...
+         ╵                           ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:97:61:
+      97 │ ...Year = this.yearFilter ? proyecto.año === this.yearFilter : true;
+         ╵                                             ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:99:6:
+      99 │     });
+         ╵       ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:100:8:
+      100 │     this.updateCharts();
+          ╵         ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:100:23:
+      100 │     this.updateCharts();
+          ╵                        ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'updateCharts'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:103:2:
+      103 │   updateCharts(): void {
+          ╵   ~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:103:16:
+      103 │   updateCharts(): void {
+          ╵                 ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:10:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵           ~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'verde'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:10:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵           ~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:18:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵                   ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:48:
+      105 │ ... this.filteredProyectos.filter(p => p.indicadores === 'VERDE')...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:86:
+      105 │ ....filteredProyectos.filter(p => p.indicadores === 'VERDE').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:10:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵           ~~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'amarillo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:10:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵           ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:21:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵                      ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:51:
+      106 │ ... this.filteredProyectos.filter(p => p.indicadores === 'AMARILL...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:92:
+      106 │ ...lteredProyectos.filter(p => p.indicadores === 'AMARILLO').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:10:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵           ~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'naranja'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:10:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵           ~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:20:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵                     ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:50:
+      107 │ ... this.filteredProyectos.filter(p => p.indicadores === 'NARANJA...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:90:
+      107 │ ...ilteredProyectos.filter(p => p.indicadores === 'NARANJA').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:10:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵           ~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'rojo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:10:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵           ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:17:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵                  ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:47:
+      108 │ ... this.filteredProyectos.filter(p => p.indicadores === 'ROJO')....
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:84:
+      108 │ ...s.filteredProyectos.filter(p => p.indicadores === 'ROJO').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:8:
+      109 │     this.statusChartData.datasets[0].data = [verde, amarillo, nar...
+          ╵         ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'verde'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:45:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                     ~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'amarillo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:52:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                            ~~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'naranja'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:62:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                      ~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'rojo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:71:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                               ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:76:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:8:
+      112 │     this.completionChartData.labels = this.filteredProyectos.map(...
+          ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:38:
+      112 │ ...completionChartData.labels = this.filteredProyectos.map(p => p...
+          ╵                                 ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:65:
+      112 │ ...tionChartData.labels = this.filteredProyectos.map(p => p.nombre);
+          ╵                                                      ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:79:
+      112 │ ...tionChartData.labels = this.filteredProyectos.map(p => p.nombre);
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:8:
+      113 │     this.completionChartData.datasets[0].data = this.filteredProy...
+          ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:48:
+      113 │ ...ChartData.datasets[0].data = this.filteredProyectos.map(p => p...
+          ╵                                 ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:75:
+      113 │ ...].data = this.filteredProyectos.map(p => p.porcentaje_ejecutado);
+          ╵                                        ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:103:
+      113 │ ...].data = this.filteredProyectos.map(p => p.porcentaje_ejecutado);
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1128: Declaration or statement expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:115:0:
+      115 │ }
+          ╵ ^
+
+
+- Changes detected. Rebuilding...
+
+Application bundle generation failed. [0.160 seconds]
+
+✘ [ERROR] TS2420: Class 'ProyectosDashboardComponent' incorrectly implements interface 'OnInit'.
+  Property 'ngOnInit' is missing in type 'ProyectosDashboardComponent' but required in type 'OnInit'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:17:13:
+      17 │ export class ProyectosDashboardComponent implements OnInit {
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  'ngOnInit' is declared here.
+
+    node_modules/@angular/core/index.d.ts:7604:4:
+      7604 │     ngOnInit(): void;
+           ╵     ~~~~~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS2369: A parameter property is only allowed in a constructor implementation. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:14:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵               ~~~~~~~~~~~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS-992003: No suitable injection token for parameter 'apiService' of class 'ProyectosDashboardComponent'.
+  Consider using the @Inject decorator to specify an injection token. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:22:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                       ~~~~~~~~~~
+
+  This type does not have a value, so it cannot be used as injection token.
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:34:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                   ~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'Api'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:34:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                   ~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:37:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                      ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'Service'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:38:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                       ~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:45:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                              ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'ngOnInit'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:75:2:
+      75 │   ngOnInit(): void {
+         ╵   ~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:75:12:
+      75 │   ngOnInit(): void {
+         ╵             ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:76:8:
+      76 │     this.loadProyectos();
+         ╵         ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:76:24:
+      76 │     this.loadProyectos();
+         ╵                         ^
+
+
+✘ [ERROR] Unexpected "."
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:78:10:
+      78 │     this: .loadProyectos()
+         ╵           ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'loadProyectos'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:79:2:
+      79 │   loadProyectos(): void {
+         ╵   ~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:79:17:
+      79 │   loadProyectos(): void {
+         ╵                  ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:80:8:
+      80 │     this.apiService.getProyectos().pipe(
+         ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:82:8:
+      82 │         this.errorMessage = 'Error al cargar los datos de los Proy...
+         ╵         ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'response' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:86:16:
+      86 │     ).subscribe(response => {
+         ╵                 ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:87:6:
+      87 │       this.proyectos = response.results;
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:88:6:
+      88 │       this.filteredProyectos = response.results;
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:6:
+      89 │       this.uniqueYears = [...new Set(this.proyectos.map(p => p.añ...
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:37:
+      89 │ ... this.uniqueYears = [...new Set(this.proyectos.map(p => p.año))];
+         ╵                                    ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:56:
+      89 │ ... this.uniqueYears = [...new Set(this.proyectos.map(p => p.año))];
+         ╵                                                       ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:90:6:
+      90 │       this.updateCharts();
+         ╵       ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:91:6:
+      91 │     });
+         ╵       ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'applyFilters'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:94:2:
+      94 │   applyFilters(): void {
+         ╵   ~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:94:16:
+      94 │   applyFilters(): void {
+         ╵                 ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:8:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:29:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵                              ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'proyecto' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:51:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵                                                    ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:96:33:
+      96 │       const matchesResponsible = this.responsibleFilter ? proyecto...
+         ╵                                  ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:96:102:
+      96 │ ...nsable.toLowerCase().includes(this.responsibleFilter.toLowerCas...
+         ╵                                  ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:97:26:
+      97 │       const matchesYear = this.yearFilter ? proyecto.año === this...
+         ╵                           ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:97:61:
+      97 │ ...Year = this.yearFilter ? proyecto.año === this.yearFilter : true;
+         ╵                                             ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:99:6:
+      99 │     });
+         ╵       ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:100:8:
+      100 │     this.updateCharts();
+          ╵         ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:100:23:
+      100 │     this.updateCharts();
+          ╵                        ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'updateCharts'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:103:2:
+      103 │   updateCharts(): void {
+          ╵   ~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:103:16:
+      103 │   updateCharts(): void {
+          ╵                 ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:10:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵           ~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'verde'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:10:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵           ~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:18:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵                   ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:48:
+      105 │ ... this.filteredProyectos.filter(p => p.indicadores === 'VERDE')...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:86:
+      105 │ ....filteredProyectos.filter(p => p.indicadores === 'VERDE').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:10:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵           ~~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'amarillo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:10:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵           ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:21:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵                      ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:51:
+      106 │ ... this.filteredProyectos.filter(p => p.indicadores === 'AMARILL...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:92:
+      106 │ ...lteredProyectos.filter(p => p.indicadores === 'AMARILLO').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:10:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵           ~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'naranja'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:10:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵           ~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:20:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵                     ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:50:
+      107 │ ... this.filteredProyectos.filter(p => p.indicadores === 'NARANJA...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:90:
+      107 │ ...ilteredProyectos.filter(p => p.indicadores === 'NARANJA').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:10:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵           ~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'rojo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:10:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵           ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:17:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵                  ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:47:
+      108 │ ... this.filteredProyectos.filter(p => p.indicadores === 'ROJO')....
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:84:
+      108 │ ...s.filteredProyectos.filter(p => p.indicadores === 'ROJO').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:8:
+      109 │     this.statusChartData.datasets[0].data = [verde, amarillo, nar...
+          ╵         ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'verde'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:45:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                     ~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'amarillo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:52:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                            ~~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'naranja'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:62:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                      ~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'rojo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:71:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                               ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:76:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:8:
+      112 │     this.completionChartData.labels = this.filteredProyectos.map(...
+          ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:38:
+      112 │ ...completionChartData.labels = this.filteredProyectos.map(p => p...
+          ╵                                 ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:65:
+      112 │ ...tionChartData.labels = this.filteredProyectos.map(p => p.nombre);
+          ╵                                                      ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:79:
+      112 │ ...tionChartData.labels = this.filteredProyectos.map(p => p.nombre);
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:8:
+      113 │     this.completionChartData.datasets[0].data = this.filteredProy...
+          ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:48:
+      113 │ ...ChartData.datasets[0].data = this.filteredProyectos.map(p => p...
+          ╵                                 ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:75:
+      113 │ ...].data = this.filteredProyectos.map(p => p.porcentaje_ejecutado);
+          ╵                                        ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:103:
+      113 │ ...].data = this.filteredProyectos.map(p => p.porcentaje_ejecutado);
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1128: Declaration or statement expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:115:0:
+      115 │ }
+          ╵ ^
+
+
+- Changes detected. Rebuilding...
+
+Application bundle generation failed. [0.870 seconds]
+
+✘ [ERROR] TS2420: Class 'ProyectosDashboardComponent' incorrectly implements interface 'OnInit'.
+  Property 'ngOnInit' is missing in type 'ProyectosDashboardComponent' but required in type 'OnInit'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:17:13:
+      17 │ export class ProyectosDashboardComponent implements OnInit {
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  'ngOnInit' is declared here.
+
+    node_modules/@angular/core/index.d.ts:7604:4:
+      7604 │     ngOnInit(): void;
+           ╵     ~~~~~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS2369: A parameter property is only allowed in a constructor implementation. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:14:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵               ~~~~~~~~~~~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS-992003: No suitable injection token for parameter 'apiService' of class 'ProyectosDashboardComponent'.
+  Consider using the @Inject decorator to specify an injection token. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:22:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                       ~~~~~~~~~~
+
+  This type does not have a value, so it cannot be used as injection token.
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:34:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                   ~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'Api'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:34:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                   ~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:37:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                      ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'Service'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:38:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                       ~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:45:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                              ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'ngOnInit'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:75:2:
+      75 │   ngOnInit(): void {
+         ╵   ~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:75:12:
+      75 │   ngOnInit(): void {
+         ╵             ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:76:8:
+      76 │     this.loadProyectos();
+         ╵         ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:76:24:
+      76 │     this.loadProyectos();
+         ╵                         ^
+
+
+✘ [ERROR] Unexpected "."
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:78:10:
+      78 │     this: .loadProyectos()
+         ╵           ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'loadProyectos'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:79:2:
+      79 │   loadProyectos(): void {
+         ╵   ~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:79:17:
+      79 │   loadProyectos(): void {
+         ╵                  ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:80:8:
+      80 │     this.apiService.getProyectos().pipe(
+         ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:82:8:
+      82 │         this.errorMessage = 'Error al cargar los datos de los Proy...
+         ╵         ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'response' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:86:16:
+      86 │     ).subscribe(response => {
+         ╵                 ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:87:6:
+      87 │       this.proyectos = response.results;
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:88:6:
+      88 │       this.filteredProyectos = response.results;
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:6:
+      89 │       this.uniqueYears = [...new Set(this.proyectos.map(p => p.añ...
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:37:
+      89 │ ... this.uniqueYears = [...new Set(this.proyectos.map(p => p.año))];
+         ╵                                    ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:56:
+      89 │ ... this.uniqueYears = [...new Set(this.proyectos.map(p => p.año))];
+         ╵                                                       ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:90:6:
+      90 │       this.updateCharts();
+         ╵       ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:91:6:
+      91 │     });
+         ╵       ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'applyFilters'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:94:2:
+      94 │   applyFilters(): void {
+         ╵   ~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:94:16:
+      94 │   applyFilters(): void {
+         ╵                 ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:8:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:29:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵                              ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'proyecto' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:51:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵                                                    ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:96:33:
+      96 │       const matchesResponsible = this.responsibleFilter ? proyecto...
+         ╵                                  ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:96:102:
+      96 │ ...nsable.toLowerCase().includes(this.responsibleFilter.toLowerCas...
+         ╵                                  ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:97:26:
+      97 │       const matchesYear = this.yearFilter ? proyecto.año === this...
+         ╵                           ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:97:61:
+      97 │ ...Year = this.yearFilter ? proyecto.año === this.yearFilter : true;
+         ╵                                             ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:99:6:
+      99 │     });
+         ╵       ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:100:8:
+      100 │     this.updateCharts();
+          ╵         ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:100:23:
+      100 │     this.updateCharts();
+          ╵                        ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'updateCharts'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:103:2:
+      103 │   updateCharts(): void {
+          ╵   ~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:103:16:
+      103 │   updateCharts(): void {
+          ╵                 ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:10:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵           ~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'verde'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:10:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵           ~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:18:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵                   ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:48:
+      105 │ ... this.filteredProyectos.filter(p => p.indicadores === 'VERDE')...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:86:
+      105 │ ....filteredProyectos.filter(p => p.indicadores === 'VERDE').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:10:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵           ~~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'amarillo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:10:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵           ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:21:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵                      ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:51:
+      106 │ ... this.filteredProyectos.filter(p => p.indicadores === 'AMARILL...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:92:
+      106 │ ...lteredProyectos.filter(p => p.indicadores === 'AMARILLO').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:10:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵           ~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'naranja'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:10:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵           ~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:20:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵                     ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:50:
+      107 │ ... this.filteredProyectos.filter(p => p.indicadores === 'NARANJA...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:90:
+      107 │ ...ilteredProyectos.filter(p => p.indicadores === 'NARANJA').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:10:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵           ~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'rojo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:10:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵           ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:17:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵                  ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:47:
+      108 │ ... this.filteredProyectos.filter(p => p.indicadores === 'ROJO')....
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:84:
+      108 │ ...s.filteredProyectos.filter(p => p.indicadores === 'ROJO').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:8:
+      109 │     this.statusChartData.datasets[0].data = [verde, amarillo, nar...
+          ╵         ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'verde'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:45:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                     ~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'amarillo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:52:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                            ~~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'naranja'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:62:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                      ~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'rojo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:71:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                               ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:76:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:8:
+      112 │     this.completionChartData.labels = this.filteredProyectos.map(...
+          ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:38:
+      112 │ ...completionChartData.labels = this.filteredProyectos.map(p => p...
+          ╵                                 ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:65:
+      112 │ ...tionChartData.labels = this.filteredProyectos.map(p => p.nombre);
+          ╵                                                      ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:79:
+      112 │ ...tionChartData.labels = this.filteredProyectos.map(p => p.nombre);
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:8:
+      113 │     this.completionChartData.datasets[0].data = this.filteredProy...
+          ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:48:
+      113 │ ...ChartData.datasets[0].data = this.filteredProyectos.map(p => p...
+          ╵                                 ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:75:
+      113 │ ...].data = this.filteredProyectos.map(p => p.porcentaje_ejecutado);
+          ╵                                        ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:103:
+      113 │ ...].data = this.filteredProyectos.map(p => p.porcentaje_ejecutado);
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1128: Declaration or statement expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:115:0:
+      115 │ }
+          ╵ ^
+
+
+- Changes detected. Rebuilding...
+
+Application bundle generation failed. [0.503 seconds]
+
+✘ [ERROR] TS2420: Class 'ProyectosDashboardComponent' incorrectly implements interface 'OnInit'.
+  Property 'ngOnInit' is missing in type 'ProyectosDashboardComponent' but required in type 'OnInit'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:17:13:
+      17 │ export class ProyectosDashboardComponent implements OnInit {
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  'ngOnInit' is declared here.
+
+    node_modules/@angular/core/index.d.ts:7604:4:
+      7604 │     ngOnInit(): void;
+           ╵     ~~~~~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS2369: A parameter property is only allowed in a constructor implementation. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:14:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵               ~~~~~~~~~~~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS-992003: No suitable injection token for parameter 'apiService' of class 'ProyectosDashboardComponent'.
+  Consider using the @Inject decorator to specify an injection token. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:22:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                       ~~~~~~~~~~
+
+  This type does not have a value, so it cannot be used as injection token.
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:34:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                   ~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'Api'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:34:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                   ~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:37:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                      ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'Service'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:38:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                       ~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:45:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                              ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'ngOnInit'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:75:2:
+      75 │   ngOnInit(): void {
+         ╵   ~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:75:12:
+      75 │   ngOnInit(): void {
+         ╵             ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:76:8:
+      76 │     this.loadProyectos();
+         ╵         ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:76:24:
+      76 │     this.loadProyectos();
+         ╵                         ^
+
+
+✘ [ERROR] Unexpected "."
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:78:10:
+      78 │     this: .loadProyectos()
+         ╵           ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'loadProyectos'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:79:2:
+      79 │   loadProyectos(): void {
+         ╵   ~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:79:17:
+      79 │   loadProyectos(): void {
+         ╵                  ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:80:8:
+      80 │     this.apiService.getProyectos().pipe(
+         ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:82:8:
+      82 │         this.errorMessage = 'Error al cargar los datos de los Proy...
+         ╵         ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'response' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:86:16:
+      86 │     ).subscribe(response => {
+         ╵                 ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:87:6:
+      87 │       this.proyectos = response.results;
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:88:6:
+      88 │       this.filteredProyectos = response.results;
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:6:
+      89 │       this.uniqueYears = [...new Set(this.proyectos.map(p => p.añ...
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:37:
+      89 │ ... this.uniqueYears = [...new Set(this.proyectos.map(p => p.año))];
+         ╵                                    ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:56:
+      89 │ ... this.uniqueYears = [...new Set(this.proyectos.map(p => p.año))];
+         ╵                                                       ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:90:6:
+      90 │       this.updateCharts();
+         ╵       ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:91:6:
+      91 │     });
+         ╵       ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'applyFilters'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:94:2:
+      94 │   applyFilters(): void {
+         ╵   ~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:94:16:
+      94 │   applyFilters(): void {
+         ╵                 ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:8:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:29:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵                              ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'proyecto' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:51:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵                                                    ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:96:33:
+      96 │       const matchesResponsible = this.responsibleFilter ? proyecto...
+         ╵                                  ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:96:102:
+      96 │ ...nsable.toLowerCase().includes(this.responsibleFilter.toLowerCas...
+         ╵                                  ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:97:26:
+      97 │       const matchesYear = this.yearFilter ? proyecto.año === this...
+         ╵                           ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:97:61:
+      97 │ ...Year = this.yearFilter ? proyecto.año === this.yearFilter : true;
+         ╵                                             ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:99:6:
+      99 │     });
+         ╵       ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:100:8:
+      100 │     this.updateCharts();
+          ╵         ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:100:23:
+      100 │     this.updateCharts();
+          ╵                        ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'updateCharts'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:103:2:
+      103 │   updateCharts(): void {
+          ╵   ~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:103:16:
+      103 │   updateCharts(): void {
+          ╵                 ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:10:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵           ~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'verde'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:10:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵           ~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:18:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵                   ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:48:
+      105 │ ... this.filteredProyectos.filter(p => p.indicadores === 'VERDE')...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:86:
+      105 │ ....filteredProyectos.filter(p => p.indicadores === 'VERDE').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:10:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵           ~~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'amarillo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:10:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵           ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:21:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵                      ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:51:
+      106 │ ... this.filteredProyectos.filter(p => p.indicadores === 'AMARILL...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:92:
+      106 │ ...lteredProyectos.filter(p => p.indicadores === 'AMARILLO').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:10:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵           ~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'naranja'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:10:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵           ~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:20:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵                     ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:50:
+      107 │ ... this.filteredProyectos.filter(p => p.indicadores === 'NARANJA...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:90:
+      107 │ ...ilteredProyectos.filter(p => p.indicadores === 'NARANJA').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:10:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵           ~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'rojo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:10:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵           ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:17:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵                  ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:47:
+      108 │ ... this.filteredProyectos.filter(p => p.indicadores === 'ROJO')....
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:84:
+      108 │ ...s.filteredProyectos.filter(p => p.indicadores === 'ROJO').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:8:
+      109 │     this.statusChartData.datasets[0].data = [verde, amarillo, nar...
+          ╵         ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'verde'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:45:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                     ~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'amarillo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:52:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                            ~~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'naranja'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:62:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                      ~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'rojo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:71:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                               ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:76:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:8:
+      112 │     this.completionChartData.labels = this.filteredProyectos.map(...
+          ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:38:
+      112 │ ...completionChartData.labels = this.filteredProyectos.map(p => p...
+          ╵                                 ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:65:
+      112 │ ...tionChartData.labels = this.filteredProyectos.map(p => p.nombre);
+          ╵                                                      ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:79:
+      112 │ ...tionChartData.labels = this.filteredProyectos.map(p => p.nombre);
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:8:
+      113 │     this.completionChartData.datasets[0].data = this.filteredProy...
+          ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:48:
+      113 │ ...ChartData.datasets[0].data = this.filteredProyectos.map(p => p...
+          ╵                                 ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:75:
+      113 │ ...].data = this.filteredProyectos.map(p => p.porcentaje_ejecutado);
+          ╵                                        ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:103:
+      113 │ ...].data = this.filteredProyectos.map(p => p.porcentaje_ejecutado);
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1128: Declaration or statement expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:115:0:
+      115 │ }
+          ╵ ^
+
+
+- Changes detected. Rebuilding...
+
+Application bundle generation failed. [3.423 seconds]
+
+✘ [ERROR] TS2420: Class 'ProyectosDashboardComponent' incorrectly implements interface 'OnInit'.
+  Property 'ngOnInit' is missing in type 'ProyectosDashboardComponent' but required in type 'OnInit'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:17:13:
+      17 │ export class ProyectosDashboardComponent implements OnInit {
+         ╵              ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  'ngOnInit' is declared here.
+
+    node_modules/@angular/core/index.d.ts:7604:4:
+      7604 │     ngOnInit(): void;
+           ╵     ~~~~~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS2369: A parameter property is only allowed in a constructor implementation. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:14:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵               ~~~~~~~~~~~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS-992003: No suitable injection token for parameter 'apiService' of class 'ProyectosDashboardComponent'.
+  Consider using the @Inject decorator to specify an injection token. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:22:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                       ~~~~~~~~~~
+
+  This type does not have a value, so it cannot be used as injection token.
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:34:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                   ~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'Api'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:34:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                   ~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:37:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                      ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'Service'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:38:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                       ~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:73:45:
+      73 │   constructor(private apiService: Api-Service) {}
+         ╵                                              ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'ngOnInit'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:75:2:
+      75 │   ngOnInit(): void {
+         ╵   ~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:75:12:
+      75 │   ngOnInit(): void {
+         ╵             ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:76:8:
+      76 │     this.loadProyectos();
+         ╵         ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:76:24:
+      76 │     this.loadProyectos();
+         ╵                         ^
+
+
+✘ [ERROR] Unexpected "."
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:78:10:
+      78 │     this: .loadProyectos()
+         ╵           ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'loadProyectos'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:79:2:
+      79 │   loadProyectos(): void {
+         ╵   ~~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:79:17:
+      79 │   loadProyectos(): void {
+         ╵                  ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:80:8:
+      80 │     this.apiService.getProyectos().pipe(
+         ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:82:8:
+      82 │         this.errorMessage = 'Error al cargar los datos de los Proy...
+         ╵         ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'response' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:86:16:
+      86 │     ).subscribe(response => {
+         ╵                 ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:87:6:
+      87 │       this.proyectos = response.results;
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:88:6:
+      88 │       this.filteredProyectos = response.results;
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:6:
+      89 │       this.uniqueYears = [...new Set(this.proyectos.map(p => p.añ...
+         ╵       ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:37:
+      89 │ ... this.uniqueYears = [...new Set(this.proyectos.map(p => p.año))];
+         ╵                                    ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:89:56:
+      89 │ ... this.uniqueYears = [...new Set(this.proyectos.map(p => p.año))];
+         ╵                                                       ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:90:6:
+      90 │       this.updateCharts();
+         ╵       ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:91:6:
+      91 │     });
+         ╵       ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'applyFilters'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:94:2:
+      94 │   applyFilters(): void {
+         ╵   ~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:94:16:
+      94 │   applyFilters(): void {
+         ╵                 ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:8:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:29:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵                              ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'proyecto' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:95:51:
+      95 │     this.filteredProyectos = this.proyectos.filter(proyecto => {
+         ╵                                                    ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:96:33:
+      96 │       const matchesResponsible = this.responsibleFilter ? proyecto...
+         ╵                                  ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:96:102:
+      96 │ ...nsable.toLowerCase().includes(this.responsibleFilter.toLowerCas...
+         ╵                                  ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:97:26:
+      97 │       const matchesYear = this.yearFilter ? proyecto.año === this...
+         ╵                           ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:97:61:
+      97 │ ...Year = this.yearFilter ? proyecto.año === this.yearFilter : true;
+         ╵                                             ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:99:6:
+      99 │     });
+         ╵       ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:100:8:
+      100 │     this.updateCharts();
+          ╵         ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:100:23:
+      100 │     this.updateCharts();
+          ╵                        ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'updateCharts'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:103:2:
+      103 │   updateCharts(): void {
+          ╵   ~~~~~~~~~~~~
+
+
+✘ [ERROR] TS1005: ';' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:103:16:
+      103 │   updateCharts(): void {
+          ╵                 ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:10:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵           ~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'verde'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:10:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵           ~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:18:
+      105 │     const verde = this.filteredProyectos.filter(p => p.indicadore...
+          ╵                   ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:48:
+      105 │ ... this.filteredProyectos.filter(p => p.indicadores === 'VERDE')...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:105:86:
+      105 │ ....filteredProyectos.filter(p => p.indicadores === 'VERDE').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:10:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵           ~~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'amarillo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:10:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵           ~~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:21:
+      106 │     const amarillo = this.filteredProyectos.filter(p => p.indicad...
+          ╵                      ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:51:
+      106 │ ... this.filteredProyectos.filter(p => p.indicadores === 'AMARILL...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:106:92:
+      106 │ ...lteredProyectos.filter(p => p.indicadores === 'AMARILLO').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:10:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵           ~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'naranja'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:10:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵           ~~~~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:20:
+      107 │     const naranja = this.filteredProyectos.filter(p => p.indicado...
+          ╵                     ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:50:
+      107 │ ... this.filteredProyectos.filter(p => p.indicadores === 'NARANJA...
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:107:90:
+      107 │ ...ilteredProyectos.filter(p => p.indicadores === 'NARANJA').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:10:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵           ~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'rojo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:10:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵           ~~~~
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:17:
+      108 │     const rojo = this.filteredProyectos.filter(p => p.indicadores...
+          ╵                  ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:47:
+      108 │ ... this.filteredProyectos.filter(p => p.indicadores === 'ROJO')....
+          ╵                                   ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:108:84:
+      108 │ ...s.filteredProyectos.filter(p => p.indicadores === 'ROJO').length;
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:8:
+      109 │     this.statusChartData.datasets[0].data = [verde, amarillo, nar...
+          ╵         ^
+
+
+✘ [ERROR] TS2304: Cannot find name 'verde'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:45:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                     ~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'amarillo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:52:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                            ~~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'naranja'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:62:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                      ~~~~~~~
+
+
+✘ [ERROR] TS2304: Cannot find name 'rojo'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:71:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                               ~~~~
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:109:76:
+      109 │ ...tusChartData.datasets[0].data = [verde, amarillo, naranja, rojo];
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:8:
+      112 │     this.completionChartData.labels = this.filteredProyectos.map(...
+          ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:38:
+      112 │ ...completionChartData.labels = this.filteredProyectos.map(p => p...
+          ╵                                 ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:65:
+      112 │ ...tionChartData.labels = this.filteredProyectos.map(p => p.nombre);
+          ╵                                                      ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:112:79:
+      112 │ ...tionChartData.labels = this.filteredProyectos.map(p => p.nombre);
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1005: ':' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:8:
+      113 │     this.completionChartData.datasets[0].data = this.filteredProy...
+          ╵         ^
+
+
+✘ [ERROR] TS2532: Object is possibly 'undefined'. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:48:
+      113 │ ...ChartData.datasets[0].data = this.filteredProyectos.map(p => p...
+          ╵                                 ~~~~
+
+
+✘ [ERROR] TS7006: Parameter 'p' implicitly has an 'any' type. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:75:
+      113 │ ...].data = this.filteredProyectos.map(p => p.porcentaje_ejecutado);
+          ╵                                        ^
+
+
+✘ [ERROR] TS1005: ',' expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:113:103:
+      113 │ ...].data = this.filteredProyectos.map(p => p.porcentaje_ejecutado);
+          ╵                                                                    ^
+
+
+✘ [ERROR] TS1128: Declaration or statement expected. [plugin angular-compiler]
+
+    src/app/pages/proyectos-dashboard/proyectos-dashboard.component.ts:115:0:
+      115 │ }
+          ╵ ^
